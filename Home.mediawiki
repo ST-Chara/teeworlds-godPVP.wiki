@@ -1,0 +1,18 @@
+Welcome to the ddnet-pvp wiki!
+编译教程：
+Compilation tutorial：
+git clone https://github.com/ST-Chara/ddnet-pvp
+cd ddnet-pvp
+cmake .
+make
+vi autoexec.cfg
+
+填写你自己的信息就行
+Just fill in your own information
+
+Ubuntu:sudo apt install build-essential cmake git libcurl4-openssl-dev libssl-dev libfreetype6-dev libglew-dev libnotify-dev libogg-dev libopus-dev libopusfile-dev libpnglite-dev libsdl2-dev libsqlite3-dev libwavpack-dev python google-mock libsdl bam git libfreetype6-dev libsdl2-dev python3 libicu-dev libmaxminddb-dev
+
+基本上要开tws服务器只需要这些lib了
+Basically, you only need these libs to open all Teeworlds servers
+
+
