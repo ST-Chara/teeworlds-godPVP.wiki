@@ -1,4 +1,5 @@
 Welcome to the ddnet-pvp wiki!
+
 编译教程：
 
 Compilation tutorial：
